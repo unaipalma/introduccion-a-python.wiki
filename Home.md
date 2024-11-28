@@ -1,6 +1,6 @@
-## 📚 Índice de Archivos
+# 📚 Índice de Archivos
 
-### 📖 Contenido
+## 📖 Contenido
 1. 📝 [Formatación y sintaxis](./01.%20Formatacion%20y%20sintaxis.md)
 2. 🔢 [Tipos de datos](./02.%20Tipos%20de%20datos.md)
 3. ✏️ [Variables](./03.%20Variables.md)
