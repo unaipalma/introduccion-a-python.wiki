@@ -1,7 +1,7 @@
 # 📚 Índice de Archivos
 
 ## 📖 Contenido
-1. 📝 [Formatación y sintaxis](./01.%20Formatacion%20y%20sintaxis)
+1. 📝 [Formatación y sintaxis](./01.-Formatación-y-sintaxis)
 2. 🔢 [Tipos de datos](./02.%20Tipos%20de%20datos)
 3. ✏️ [Variables](./03.%20Variables)
 4. ➕ [Operadores](./04.%20Operadores)
