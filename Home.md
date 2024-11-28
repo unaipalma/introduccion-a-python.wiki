@@ -1,5 +1,3 @@
-# Documentos para la introducción a Python
-
 ## 📚 Índice de Archivos
 
 ### 📖 Contenido
