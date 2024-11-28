@@ -20,7 +20,3 @@ Este es un índice de los archivos disponibles en este repositorio. Haz clic en 
 11. 🧩 [Conceptos básicos de programación modular](./11.%20Conceptos%20básicos%20de%20programación%20modular.md)
 12. 📂 [Introducción a archivos](./12.%20Introducción%20a%20archivos.md)
 13. 🧠 [Conceptos adicionales](./13.%20Conceptos%20adicionales.md)
-
----
-
-✨ **Explora cada tema y aprende más sobre programación. ¡Buena suerte!** 🚀
