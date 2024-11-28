@@ -2,7 +2,7 @@
 
 ## 📖 Contenido
 1. 📝 [Formatación y sintaxis](./01.-Formatación-y-sintaxis)
-2. 🔢 [Tipos de datos](./02.-Tipos-de-datos)
+2. 🔢 [Tipos de datos](./02.-Tipos-de-datos-básicos)
 3. ✏️ [Variables](./03.-Variables)
 4. ➕ [Operadores](./04.-Operadores)
 5. 🔄 [Estructuras de control](./05.-Estructuras-de-control)
