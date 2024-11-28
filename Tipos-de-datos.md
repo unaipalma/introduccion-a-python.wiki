@@ -6,4 +6,5 @@
 - Cadenas de texto (`str`): ej. **"fumar mata"**
 ### **Booleanos**
 - Verdadero/Falso (`bool`) == 1/0: ej. **isnombreAlex=True**
-### **Otros**- Valor nulo (`None`): ej. **nombre=None**
+### **Otros**
+- Valor nulo (`None`): ej. **nombre=None**
