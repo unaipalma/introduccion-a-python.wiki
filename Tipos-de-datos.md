@@ -1,5 +1,5 @@
 ### **Datos numéricos**
-- Enteros (`int`): **ej. **18**
+- Enteros (`int`): ej. **18**
 - Flotantes (`float`): ej. **3,1415926**
 - Complejos (`complex`): ej. ninguno porque no lo vamos a tocar
 ### **Datos de texto**
