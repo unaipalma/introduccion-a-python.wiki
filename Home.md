@@ -14,3 +14,4 @@
 11. 🧩 [Conceptos básicos de programación modular](./11.-Conceptos-básicos-de-programación-modular)
 12. 📂 [Introducción a archivos](./12.-Introducción-a-archivos)
 13. ⏫ [Conceptos adicionales](./13.-Conceptos-adicionales)
+14. 🧠 [Pensamiento Lógico y Procedural](./14.-Pensamiento-Lógico-y-Procedural-en-Python)
